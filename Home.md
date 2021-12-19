@@ -1,7 +1,3 @@
-Welcome to the Rename-Processor wiki!
-
-Welcome to the Rename-Processor wiki!
-
 -open up the script (Rename Processor.bat)
 
 -do the difficult job of choosing between intel and amd (personally, i'm a fan of team blue)
